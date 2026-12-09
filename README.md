@@ -1,4 +1,5 @@
 ## MCP Directory
+- [TRTcompare.co MCP](https://trtcompare.co/assistants) - Keyless remote Streamable HTTP MCP server (`https://trtcompare.co/api/mcp`, Official MCP Registry `co.trtcompare/trt-clinic-prices` v2.4.0) with 6 tools for comparing 12-month all-in US online TRT & enclomiphene clinic costs across 43+ clinics, state/budget matching, and Vermeulen Free Testosterone calculation.
 
 a directory for Awesome MCP Servers.
 
